@@ -1,0 +1,16 @@
+Model,Config,Threshold,Accuracy,Precision,Recall,F1-Score,AUC-ROC,AUC-PR
+Logistic Regression,CW_Manual,0.6,86.43,42.67,59.59,49.73,79.52,43.43
+Logistic Regression,CW_Auto_Balanced,0.6,86.29,42.31,59.59,49.49,79.48,43.43
+Logistic Regression,CW_Custom_Ratio,0.6,86.41,42.58,59.05,49.48,79.51,43.22
+Random Forest,CW_Custom_Ratio,0.25,86.13,40.96,52.26,45.93,78.14,42.31
+Random Forest,CW_Manual,0.2,84.58,37.94,57.97,45.87,78.03,42.31
+Random Forest,CW_Auto_Balanced,0.2,84.57,37.83,57.44,45.61,77.87,41.88
+Naive Bayes,CW_Auto_Balanced,0.1,79.42,30.12,62.61,40.67,76.9,36.22
+Naive Bayes,CW_Custom_Ratio,0.1,79.42,30.12,62.61,40.67,76.9,36.22
+Naive Bayes,CW_Manual,0.1,79.42,30.12,62.61,40.67,76.9,36.22
+KNN,CW_Auto_Balanced,0.2,69.35,21.98,67.46,33.16,73.2,32.04
+KNN,CW_Manual,0.2,69.35,21.98,67.46,33.16,73.2,32.04
+KNN,CW_Custom_Ratio,0.2,69.35,21.98,67.46,33.16,73.2,32.04
+Decision Tree,CW_Manual,0.1,84.43,31.71,33.08,32.38,62.03,18.08
+Decision Tree,CW_Auto_Balanced,0.85,84.43,31.49,32.44,31.95,61.7,17.87
+Decision Tree,CW_Custom_Ratio,0.1,84.3,31.13,32.44,31.77,61.66,17.72

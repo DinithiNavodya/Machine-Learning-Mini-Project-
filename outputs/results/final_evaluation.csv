@@ -1,0 +1,6 @@
+Model,Threshold,Accuracy,Precision,Recall,F1-Score,AUC-ROC,AUC-PR
+Random Forest (Tuned),0.5,87.55,46.07,61.21,52.57,80.93,48.25
+Decision Tree (Tuned),0.7,87.81,46.7,57.97,51.73,79.27,43.89
+Logistic Reg (Tuned),0.65,87.4,45.18,55.6,49.86,79.67,44.09
+KNN (Tuned),0.3,85.65,38.7,46.88,42.4,73.15,32.41
+Naive Bayes,0.1,79.42,30.12,62.61,40.67,76.9,36.22

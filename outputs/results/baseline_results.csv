@@ -1,0 +1,6 @@
+Model,Strategy,Threshold,Accuracy,Precision,Recall,F1-Score,AUC-ROC,AUC-PR
+Naive Bayes,Baseline,0.5,82.56,32.16,49.35,38.95,76.9,36.22
+Random Forest,Baseline,0.5,89.4,55.51,29.85,38.82,78.32,42.65
+KNN,Baseline,0.5,89.07,52.88,27.69,36.35,73.2,32.04
+Decision Tree,Baseline,0.5,83.52,29.51,33.3,31.29,61.64,17.46
+Logistic Regression,Baseline,0.5,89.7,63.51,20.26,30.72,79.61,44.37

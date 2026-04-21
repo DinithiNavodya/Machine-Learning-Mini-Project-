@@ -1,0 +1,6 @@
+Model,Method,Subset Size,n_iter/combos,CV Folds,Best CV F1,Test F1
+Random Forest,RandomizedSearch,30%,20,3,50.43%,52.57%
+Logistic Regression,GridSearch,30%,10,3,44.52%,44.87%
+Decision Tree,GridSearch,30%,90,3,44.99%,48.00%
+KNN,GridSearch,30%,20,3,37.81%,37.42%
+Naive Bayes,No Tuning,100%,N/A,N/A,N/A,38.95%
